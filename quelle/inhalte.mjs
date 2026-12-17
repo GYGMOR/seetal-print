@@ -23,7 +23,7 @@ export const firma = {
     datenschutz: 'https://web3forms.com/privacy',
   },
   // Hosting-Anbieter der Website, z. B. 'GitHub Pages (GitHub, Inc., USA)' – leer lassen, solange noch nicht festgelegt.
-  hosting: '',
+  hosting: 'Vercel Inc., USA',
   social: {
     instagram: 'https://www.instagram.com/seetal_print.ch/',
     facebook: 'https://www.facebook.com/JCUT.Beschriftung.Textildruck.Banner.Aufkleber',
